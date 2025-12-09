@@ -1,0 +1,5 @@
+opencv-python
+mediapipe
+pyautogui
+numpy<2
+keyboard
